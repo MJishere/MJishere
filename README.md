@@ -51,29 +51,33 @@
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
+
+#### 📄 [AI Resume Analyzer — Production-Grade DevOps on AWS EKS](https://github.com/MJishere/ai-resume-analyzer)
+> Production-grade AI Resume Analyzer built with FastAPI and Streamlit, featuring complete DevOps automation. Infrastructure is provisioned with Terraform, CI/CD is powered by Jenkins, container images are scanned with Trivy and pushed to Amazon ECR, and the application is deployed on Amazon EKS. Includes AWS Load Balancer Controller, Prometheus, Grafana, Metrics Server, Kubernetes Ingress, and remote Terraform state management using S3 and DynamoDB.
+
+`AWS` `EKS` `Terraform` `Jenkins` `Docker` `Kubernetes` `Helm` `Prometheus` `Grafana` `Trivy` `ECR` `FastAPI` `Streamlit` `OpenAI`
+
+---
 
 #### 🤖 [AI Fitness Coach — End-to-End MLOps on AWS EKS](https://github.com/MJishere/ai-fitness-coach-mlops)
-> Full MLOps pipeline with FastAPI + Streamlit, containerized via Docker, deployed on AWS EKS using Jenkins CI/CD and Terraform IaC. Includes automated infra bootstrapping, ECR image management, and S3/DynamoDB remote state.
+> Full MLOps pipeline with FastAPI + Streamlit, containerized via Docker, deployed on AWS EKS using Jenkins CI/CD and Terraform IaC. Includes automated infrastructure provisioning, Amazon ECR image management, and S3/DynamoDB remote state.
 
 `AWS EKS` `Jenkins` `Terraform` `Docker` `Python` `FastAPI` `ECR` `IAM` `VPC`
 
 ---
 
 #### 🌦️ [Live Weather Dashboard — Cloud-Native CI/CD Pipeline](https://github.com/MJishere/weather-dashboard-devops)
-> Node.js + React weather dashboard containerized with Docker, infrastructure provisioned with Terraform, deployed on AWS EKS with full Jenkins CI/CD pipeline for automated image builds and Kubernetes rollouts.
+> Node.js + React weather dashboard containerized with Docker, infrastructure provisioned with Terraform, deployed on AWS EKS using a complete Jenkins CI/CD pipeline for automated image builds and Kubernetes deployments.
 
 `AWS EKS` `Jenkins` `Terraform` `Docker` `Node.js` `React` `ECR`
 
 ---
 
 #### 💻 [Real-Time Pair Programming App — Cloud Deployment](https://github.com/MJishere/real-time-pair-programming-app)
-> Collaborative real-time coding platform built with FastAPI, WebSockets, PostgreSQL, React (TypeScript), and Monaco Editor. Deployed on AWS EC2 using Docker Compose.
+> Collaborative real-time coding platform built with FastAPI, WebSockets, PostgreSQL, React (TypeScript), and Monaco Editor. Containerized with Docker and deployed on AWS EC2 using Docker Compose.
 
 `FastAPI` `WebSockets` `PostgreSQL` `React` `TypeScript` `Docker` `AWS EC2`
-
----
-
 ### 📜 Certifications
 
 | Certification | Issuer | Year |
