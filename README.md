@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-- 🏗️ Cloud & DevOps Engineer with **1.5 years of professional experience** at Altimetrik — enterprise AWS, multi-account infrastructure, Security Hub, GuardDuty, SCPs, Terraform, and CI/CD automation
+- 🏗️ Cloud & DevOps Engineer with **3 years of professional experience** at Altimetrik — enterprise AWS, multi-account infrastructure, Security Hub, GuardDuty, SCPs, Terraform, and CI/CD automation
 - 🎓 **AWS Certified Solutions Architect Associate** (2025) | **HashiCorp Terraform Associate** (2026)
 - 🚀 Building production-grade DevOps projects: EKS, Jenkins, Terraform, Docker, Prometheus, Grafana
 - 📚 Currently completing a **DevOps Professional Course** (Aug 2026) | Actively exploring CKA
